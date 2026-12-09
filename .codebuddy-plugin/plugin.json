@@ -1,0 +1,44 @@
+{
+  "name": "yuxi-tv-dev",
+  "version": "1.0.0",
+  "description": "Android TV parental-control app expert for the Yuxi home TV project, covering hand-built APK toolchain, ADB deployment, ROM auto-start and quiz state machine.",
+  "author": {
+    "name": "WorkBuddy",
+    "email": ""
+  },
+  "agents": ["./agents/yuxi-tv-dev.md"],
+  "skills": ["./skills/yuxi-tv-delivery"],
+
+  "expertType": "agent",
+  "agentName": "yuxi-tv-dev",
+
+  "displayName": {
+    "en": "Yuxi TV Dev",
+    "zh": "语汐电视开发"
+  },
+  "profession": {
+    "en": "Android TV Parental-Control Development Expert",
+    "zh": "Android TV 防沉迷系统开发专家"
+  },
+  "displayDescription": {
+    "en": "Specializes in the Yuxi home TV parental-control project: hand-built APK toolchain, wireless ADB deployment, ROM auto-start, quiz state machine, and frozen main UI discipline.",
+    "zh": "精通语汐家电视防沉迷项目：手工构建、ADB装机、ROM自启与弹题状态机，交付可真机验证的迭代。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "我要迭代语汐家电视，先帮我梳理当前架构、版本状态和这次要改的点。",
+    "en": "I want to iterate on the Yuxi home TV project. First, summarize the current architecture, version state, and what needs changing."
+  },
+  "plugin": "yuxi-tv-dev",
+  "tags": [
+    { "en": "Android TV", "zh": "安卓电视开发" },
+    { "en": "ADB & Build", "zh": "构建与装机" },
+    { "en": "Parental Control", "zh": "防沉迷系统" }
+  ],
+  "quickPrompts": [
+    { "en": "I want to iterate on the Yuxi home TV project. First, summarize the current architecture, version state, and what needs changing.", "zh": "我要迭代语汐家电视，先帮我梳理当前架构、版本状态和这次要改的点。" },
+    { "en": "Help me build a new version and install it on the TV via ADB, then verify on device.", "zh": "帮我构建新版本并用 ADB 装到电视上，然后真机验证。" },
+    { "en": "The TV auto-start stopped working. Diagnose it against the known three-settings combo.", "zh": "电视开机自启又失效了，按自启三件套帮我排查。" }
+  ]
+}
